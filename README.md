@@ -34,6 +34,7 @@ Internal tool for managing employee vacation scheduling across departments. Stac
 ```
 Languages       Python (primary) · HTML/CSS · SQL (basic)
 Frameworks      Flask · FastAPI · SQLAlchemy
+ML/Scientific   PyTorch · scikit-learn · NumPy · pandas · Matplotlib
 Tools           Git · LaTeX · Obsidian
 Domain          Process engineering · Petroleum refining
                 Energy management · ISO 50001 · Bioreactor modelling
