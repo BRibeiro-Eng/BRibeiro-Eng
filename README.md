@@ -52,8 +52,8 @@ Process engineering trains you to think in systems — inputs, outputs, constrai
 
 ## Education
 
-**MSc Chemical and Biological Engineering** · NOVA FCT *(2023–present)*  
-**BSc Chemical and Biological Engineering** · NOVA FCT *(2020–2023)*
+**MSc Chemical and Biological Engineering** · NOVA FCT *(2024–present)*  
+**BSc Chemical and Biological Engineering** · NOVA FCT *(2021–2024)*
 
 ---
 
